@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bridgeview Accounting | Remote bookkeeping, AP/AR and payroll support for US businesses</title>
+<meta name="claude:search" content="Website for Bridgeview Accounting, an accounting firm offering remote bookkeeping, AP, AR and payroll support, financial reporting, tax-ready books, and Business Central and AI services to US businesses. Visitors read about each service and contact the firm by email. Dark slate hero with a line drawing of a cable-stayed bridge whose six towers name the services.">
+<meta name="description" content="Bridgeview Accounting provides remote bookkeeping, AP/AR and collections, payroll support, financial reporting, tax-ready books, Business Central migrations and AI integration for US businesses, on Pacific time.">
+<link rel="canonical" href="https://bridgeviewaccounting.com/">
+<link rel="alternate" hreflang="en-US" href="https://bridgeviewaccounting.com/">
+<link rel="alternate" hreflang="en-CA" href="https://bridgeviewaccounting.ca/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231E3A43'/%3E%3Cpath d='M12 44h40M22 16v32M42 16v32M22 18 8 44M22 18l14 26M42 18 28 44M42 18l14 26' stroke='%23fff' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='22' cy='14' r='3' fill='%23F2C230'/%3E%3Ccircle cx='42' cy='14' r='3' fill='%23F2C230'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --slate: #1E3A43;
+    --slate-deep: #15292F;
+    --steel: #5C7480;
+    --fog: #EEF2F1;
+    --ink: #142027;
+    --signal: #F2C230;
+    --white: #FFFFFF;
+    --measure: 62ch;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    margin: 0;
+    font-family: "Archivo", system-ui, sans-serif;
+    font-variation-settings: "wdth" 100;
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    color: var(--ink);
+    background: var(--white);
+  }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--signal); outline-offset: 3px; border-radius: 2px; }
+  .wrap { width: min(1160px, 100% - 3rem); margin-inline: auto; }
+  .skip { position: absolute; left: -999px; top: 0; background: var(--signal); color: var(--ink); padding: .5rem 1rem; z-index: 10; }
+  .skip:focus { left: 1rem; }
+
+  /* Header */
+  .site-header { background: var(--slate); color: var(--white); }
+  .site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1.25rem; }
+  .brand { white-space: nowrap; text-decoration: none; font-weight: 750; font-variation-settings: "wdth" 115; font-size: 1.125rem; letter-spacing: .01em; }
+  .brand span { font-weight: 400; opacity: .75; }
+  .site-header nav a { text-decoration: none; margin-left: 1.5rem; font-size: .95rem; opacity: .85; }
+  .site-header nav a:hover { opacity: 1; text-decoration: underline; text-underline-offset: 4px; }
+  @media (max-width: 640px) { .site-header nav a:not(.nav-contact) { display: none; } .brand { font-size: 1rem; } }
+
+  /* Hero */
+  .hero { background: var(--slate); color: var(--white); padding-top: clamp(2.5rem, 7vw, 5.5rem); overflow: hidden; }
+  .hero h1 {
+    margin: 0;
+    max-width: 17ch;
+    font-size: clamp(2.4rem, 6.2vw, 4.75rem);
+    line-height: 1.02;
+    font-weight: 780;
+    font-variation-settings: "wdth" 120;
+    letter-spacing: -.01em;
+  }
+  .hero p.lede { max-width: 52ch; margin: 1.5rem 0 2rem; font-size: clamp(1.05rem, 1.6vw, 1.25rem); color: #D3DEDF; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; align-items: center; }
+  .btn {
+    display: inline-block; text-decoration: none; font-weight: 700;
+    background: var(--signal); color: var(--ink);
+    padding: .85rem 1.4rem; border-radius: 4px;
+  }
+  .btn:hover { background: #FFD24A; }
+  .hero .quiet { color: #D3DEDF; text-underline-offset: 4px; }
+
+  .bridge { margin-top: clamp(2.5rem, 6vw, 4.5rem); position: relative; }
+  .bridge svg { display: block; width: 100%; height: auto; }
+  .bridge ul {
+    list-style: none; margin: 0; padding: 0;
+    display: grid; grid-template-columns: repeat(6, 1fr);
+    background: var(--slate-deep); padding: .2rem 0 1.1rem;
+  }
+  .bridge li { text-align: center; }
+  .bridge li a {
+    display: inline-block; text-decoration: none;
+    font-weight: 700; font-variation-settings: "wdth" 110;
+    font-size: clamp(.78rem, 1.5vw, 1.05rem);
+    padding: .35rem .6rem; color: var(--white);
+    border-bottom: 2px solid transparent;
+  }
+  .bridge li a:hover { border-bottom-color: var(--signal); }
+  @media (max-width: 560px) { .bridge li a { font-size: .62rem; padding: .3rem .05rem; } }
+
+  /* Sections */
+  section { padding-block: clamp(3.5rem, 8vw, 6rem); }
+  h2 {
+    margin: 0 0 1rem;
+    font-size: clamp(1.75rem, 3.6vw, 2.6rem);
+    line-height: 1.1; font-weight: 760;
+    font-variation-settings: "wdth" 115;
+    color: var(--slate);
+  }
+  .intro { max-width: var(--measure); color: #33464E; margin: 0 0 2.5rem; }
+
+  .service {
+    display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr);
+    gap: 1rem 3rem; padding-block: 2.25rem;
+    border-top: 1px solid #C9D4D6;
+    scroll-margin-top: 1rem;
+  }
+  .service:last-child { border-bottom: 1px solid #C9D4D6; }
+  .service h3 {
+    margin: 0; font-size: clamp(1.35rem, 2.4vw, 1.75rem); line-height: 1.15;
+    font-weight: 740; font-variation-settings: "wdth" 112; color: var(--slate);
+  }
+  .service p { margin: 0 0 1rem; max-width: var(--measure); }
+  .service ul { margin: 0; padding-left: 1.15rem; max-width: var(--measure); color: #33464E; }
+  .service li { margin-bottom: .3rem; }
+  .service li::marker { color: var(--steel); }
+  .service p.lead-by { background: var(--fog); border-left: 3px solid var(--slate); padding: .9rem 1.1rem; color: #33464E; }
+  .service p.lead-by strong { color: var(--slate); }
+  @media (max-width: 760px) { .service { grid-template-columns: 1fr; } }
+
+
+  .team .people { margin-top: 1.5rem; }
+  .team h3 { margin: 0; font-size: clamp(1.35rem, 2.4vw, 1.75rem); font-weight: 740; font-variation-settings: "wdth" 112; color: var(--slate); }
+  .team .role { margin: .2rem 0 1rem; color: var(--steel); font-weight: 600; }
+  .team p { margin: 0 0 1rem; max-width: var(--measure); }
+  @media (max-width: 760px) { .team .people { grid-template-columns: 1fr; } }
+  .industries { background: var(--fog); }
+  .industries .grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem 2.5rem; margin-top: 2rem; }
+  .industries h3 { margin: 0 0 .4rem; font-size: 1.15rem; font-weight: 720; color: var(--slate); padding-top: .9rem; border-top: 3px solid var(--slate); }
+  .industries p { margin: 0; color: #33464E; }
+  @media (max-width: 900px) { .industries .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 520px) { .industries .grid { grid-template-columns: 1fr; } }
+  .one-provider { background: var(--fog); }
+  .one-provider .cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem 3rem; margin-top: 2rem; }
+  .one-provider h3 { margin: 0 0 .4rem; font-size: 1.15rem; font-weight: 720; color: var(--slate); }
+  .one-provider p { margin: 0; color: #33464E; }
+  @media (max-width: 760px) { .one-provider .cols { grid-template-columns: 1fr; } }
+
+  .contact { background: var(--slate-deep); color: var(--white); }
+  .contact h2 { color: var(--white); }
+  .contact .intro { color: #C3D0D2; }
+  .contact-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 3rem; }
+  .contact-item h3 { margin: 0 0 .35rem; font-size: 1rem; font-weight: 600; color: #C3D0D2; }
+  .contact-item a.big {
+    font-size: clamp(1.2rem, 2.6vw, 1.75rem); font-weight: 720;
+    font-variation-settings: "wdth" 108; text-underline-offset: 6px;
+    text-decoration-color: var(--signal); word-break: break-word;
+  }
+  .contact-item p { margin: .5rem 0 0; color: #C3D0D2; }
+  @media (max-width: 760px) { .contact-grid { grid-template-columns: 1fr; } }
+
+  footer { background: var(--slate-deep); color: #9FB2B6; font-size: .9rem; border-top: 1px solid #2C4A53; }
+  footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 2rem; padding-block: 1.5rem; }
+  footer p { margin: 0; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top">Bridgeview <span>Accounting</span></a>
+    <nav aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#industries">Industries</a>
+      <a href="#team">About</a>
+      <a href="#why">How we work</a>
+      <a class="nav-contact" href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero" id="top">
+    <div class="wrap">
+      <h1>Clear books and reliable reporting for US businesses.</h1>
+      <p class="lede">Remote bookkeeping, AP/AR, payroll support and financial reporting from an experienced accountant, working on Pacific time alongside your CPA.</p>
+      <div class="cta-row">
+        <a class="btn" href="mailto:info@bridgeviewaccounting.com?subject=Enquiry%20from%20website">Email us</a>
+        <a class="quiet" href="tel:+17253054002">Call 725-305-4002</a>
+        <a class="quiet" href="#services">See what we do</a>
+      </div>
+    </div>
+
+    <div class="bridge">
+      <svg viewBox="0 0 1200 232" aria-hidden="true" focusable="false" preserveAspectRatio="xMidYMax meet">
+        <g stroke="#FFFFFF" stroke-linecap="round" fill="none">
+          <!-- cables -->
+          <g stroke-width="1.4" opacity=".55">
+            <path d="M100 52 20 162M100 52 45 162M100 52 70 162M100 52 130 162M100 52 155 162M100 52 180 162"/>
+            <path d="M300 52 220 162M300 52 245 162M300 52 270 162M300 52 330 162M300 52 355 162M300 52 380 162"/>
+            <path d="M500 52 420 162M500 52 445 162M500 52 470 162M500 52 530 162M500 52 555 162M500 52 580 162"/>
+            <path d="M700 52 620 162M700 52 645 162M700 52 670 162M700 52 730 162M700 52 755 162M700 52 780 162"/>
+            <path d="M900 52 820 162M900 52 845 162M900 52 870 162M900 52 930 162M900 52 955 162M900 52 980 162"/>
+            <path d="M1100 52 1020 162M1100 52 1045 162M1100 52 1070 162M1100 52 1130 162M1100 52 1155 162M1100 52 1180 162"/>
+          </g>
+          <!-- towers -->
+          <g stroke-width="6">
+            <path d="M100 40v150M300 40v150M500 40v150M700 40v150M900 40v150M1100 40v150"/>
+          </g>
+          <!-- deck -->
+          <path d="M0 164h1200" stroke-width="5"/>
+        </g>
+        <!-- tower lights -->
+        <g fill="#F2C230">
+          <circle cx="100" cy="34" r="5"/><circle cx="300" cy="34" r="5"/><circle cx="500" cy="34" r="5"/><circle cx="700" cy="34" r="5"/><circle cx="900" cy="34" r="5"/><circle cx="1100" cy="34" r="5"/>
+        </g>
+        <!-- water -->
+        <rect x="0" y="192" width="1200" height="40" fill="#15292F"/>
+        <path d="M0 192h1200" stroke="#2C4A53" stroke-width="2"/>
+      </svg>
+      <ul aria-label="Our services">
+        <li><a href="#accounting">Accounting</a></li>
+        <li><a href="#bookkeeping">Bookkeeping</a></li>
+        <li><a href="#apar">AP, AR &amp; payroll</a></li>
+        <li><a href="#reporting">Reporting</a></li>
+        <li><a href="#tax">Tax-ready</a></li>
+        <li><a href="#systems">Systems &amp; AI</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <h2>Services</h2>
+      <p class="intro">Start with the service you need today and add more as your business grows. You work directly with an experienced accountant, not a call center. All work is done remotely, with secure file sharing and video calls.</p>
+
+      <article class="service" id="accounting">
+        <h3>Accounting</h3>
+        <div>
+          <p>Financial statements and reporting you can rely on, whether it's for your banker, your investors or your own planning.</p>
+          <ul>
+            <li>Monthly, quarterly and year-end financial statements</li>
+            <li>Year-end adjustments and working papers for your CPA</li>
+            <li>Accrual, prepaid and fixed asset schedules</li>
+            <li>Accounting system setup, clean-up and catch-up work</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="service" id="bookkeeping">
+        <h3>Bookkeeping</h3>
+        <div>
+          <p>Up-to-date books every month, so you always know where your business stands and year-end is never a scramble.</p>
+          <ul>
+            <li>Recording transactions and bank and credit card reconciliations</li>
+            <li>Month-end close and adjusting entries</li>
+            <li>Sales tax tracking and reports for your filings</li>
+            <li>QuickBooks Online, Xero and Business Central</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="service" id="apar">
+        <h3>AP, AR, collections and payroll support</h3>
+        <div>
+          <p>Keep cash moving and your team paid on time, without the admin landing on your desk.</p>
+          <ul>
+            <li>Vendor bill entry, approvals and ACH payment runs</li>
+            <li>1099 vendor tracking and W-9 collection</li>
+            <li>Customer invoicing and aged receivables reporting</li>
+            <li>Collections follow-up on overdue business accounts: reminders, statements and calls</li>
+            <li>Payroll support through Gusto, ADP or Paychex: pay runs, reconciliations and W-2 year-end</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="service" id="reporting">
+        <h3>Financial reporting packages</h3>
+        <div>
+          <p>Clear, consistent reporting packages for owners, boards, lenders and investors, ready on a set schedule every month or quarter.</p>
+          <ul>
+            <li>Income statement, balance sheet and cash flow with comparatives</li>
+            <li>Budget-to-actual variance analysis and commentary</li>
+            <li>KPI summaries tailored to your business</li>
+            <li>Lender and covenant reporting</li>
+            <li>Consolidated packages for multi-entity groups</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="service" id="tax">
+        <h3>Tax-ready books and CPA support</h3>
+        <div>
+          <p>Clean, reconciled books and a complete year-end package, so your CPA can file quickly and bill you less.</p>
+          <ul>
+            <li>Year-end packages with reconciliations and supporting schedules</li>
+            <li>1099 preparation support</li>
+            <li>Quarterly profit reports to help plan estimated tax payments</li>
+            <li>Answering your CPA's questions and document requests</li>
+          </ul>
+          <p style="margin-top:1rem;color:#5C7480;font-size:.95rem">We don't prepare US tax returns. We work alongside your CPA or tax preparer.</p>
+        </div>
+      </article>
+
+      <article class="service" id="systems">
+        <h3>Systems and AI</h3>
+        <div>
+          <p>Get more out of your accounting software, whether that means moving to Microsoft Dynamics 365 Business Central or putting AI to work in the system you already have.</p>
+          <ul>
+            <li>Migrations to Business Central from QuickBooks, Sage and other systems</li>
+            <li>Chart of accounts redesign, data mapping and historical data conversion</li>
+            <li>Testing, parallel runs, go-live support and user training</li>
+            <li>AI integration into existing accounting systems to automate invoice capture, coding and reconciliations</li>
+            <li>AI-assisted reporting and month-end workflows, set up with sensible controls</li>
+          </ul>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="industries" id="industries">
+    <div class="wrap">
+      <h2>Industries we know</h2>
+      <p class="intro">Bridgeview Accounting began in 2013. Since then we've provided accounting services to businesses in four industries, each with its own way of running the numbers.</p>
+      <div class="grid">
+        <div>
+          <h3>Waste and recycling</h3>
+          <p>Haulers, transfer stations and recycling operations, with fleet and equipment costs, commodity revenue and multi-site reporting.</p>
+        </div>
+        <div>
+          <h3>Technology</h3>
+          <p>Software and tech companies, with recurring revenue, project costing and reporting for owners and investors.</p>
+        </div>
+        <div>
+          <h3>Medical</h3>
+          <p>Clinics and health practices, with billing reconciliations, practitioner payments and payroll.</p>
+        </div>
+        <div>
+          <h3>Senior living</h3>
+          <p>Residences and care operators, with resident billing, staffing-heavy payroll and budgets across locations.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="team" id="team">
+    <div class="wrap">
+      <h2>Your accountant</h2>
+            <div class="people">
+        <div>
+          <h3>Sam Kulasekare</h3>
+          <p class="role">Accounting, bookkeeping, AP/AR and reporting</p>
+          <p>Sam has more than a decade of hands-on accounting experience, from staff accountant to corporate controller, including work for US-based companies. Sam handles your day-to-day books, AP, AR and payroll support and financial statements, and is your main point of contact at Bridgeview.</p>
+          <p>Sam's background covers month-end and year-end close, financial reporting for multi-entity businesses and moving companies onto new accounting systems such as Business Central and NetSuite, with experience across waste and recycling, technology, medical and senior living organizations.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="one-provider" id="why">
+    <div class="wrap">
+      <h2>How we work</h2>
+      <p class="intro">Good accounting should make running your business easier, not add another thing to chase.</p>
+      <div class="cols">
+        <div>
+          <h3>Direct access</h3>
+          <p>You deal with the same accountant every time, by email, phone or video call.</p>
+        </div>
+        <div>
+          <h3>Clear pricing in USD</h3>
+          <p>You get a quote for the agreed scope before any work starts, with no surprise invoices.</p>
+        </div>
+        <div>
+          <h3>On Pacific time</h3>
+          <p>In business since 2013. Based in British Columbia, Canada, and working on Pacific time, the same hours as the US West Coast.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <h2>Talk to us</h2>
+      <p class="intro">Call or email. Tell us what you need and we'll get back to you within one business day.</p>
+      <div class="contact-grid">
+        <div class="contact-item">
+          <h3>Email</h3>
+          <a class="big" href="mailto:info@bridgeviewaccounting.com?subject=Enquiry%20from%20website">info@bridgeviewaccounting.com</a>
+        </div>
+        <div class="contact-item">
+          <h3>Phone</h3>
+          <a class="big" href="tel:+17253054002">725-305-4002</a>
+        </div>
+        <div class="contact-item">
+          <h3>Service area</h3>
+          <p style="margin-top:0;font-size:1.15rem;color:#fff">Businesses across the United States, served remotely</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>&copy; <span id="year">2026</span> Bridgeview Accounting. <a href="https://bridgeviewaccounting.ca/">Canadian business? Visit bridgeviewaccounting.ca</a></p>
+    <p><a href="tel:+17253054002">725-305-4002</a> &nbsp;|&nbsp; <a href="mailto:info@bridgeviewaccounting.com">info@bridgeviewaccounting.com</a></p>
+  </div>
+</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
